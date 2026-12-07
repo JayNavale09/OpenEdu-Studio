@@ -1,0 +1,19 @@
+{
+  "storage_path": "./media_workspace",
+  "brand": {
+    "name": "OpenEdu",
+    "creator": "Educator",
+    "subtitle": "Open Education Initiative | Board Prep",
+    "tagline": "Master conceptual clarity and elite exam strategy."
+  },
+  "links": {
+    "youtube": "https://youtube.com/@YourChannel",
+    "telegram": "https://t.me/YourChannelInvite",
+    "whatsapp": "https://whatsapp.com/channel/YourChannel"
+  },
+  "ffmpeg": {
+    "threads": 8,
+    "preset": "ultrafast",
+    "crf": 26
+  }
+}
