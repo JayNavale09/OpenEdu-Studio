@@ -2,6 +2,8 @@
 
 > A headless educational media pipeline built for Linux and Termux environments. Automates document generation, coordinate-based PDF link injection, wireless HTTP asset ingestion, and atomic-safe FFmpeg video composition.
 
+![OpenEdu PDF Output](assets/demo_output.jpg)
+
 ## Architecture Overview
 
 1. **Document Automation (`core/vault_engine.py`):** Parses structured Markdown files, compiles publication-grade dark-mode A4 PDFs via ReportLab, and appends a community CTA card.
