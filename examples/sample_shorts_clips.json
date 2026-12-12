@@ -1,0 +1,18 @@
+{
+  "slide": "lecture_slides.mp4",
+  "facecam": "facecam_raw.mp4",
+  "resolution": "720x1280",
+  "clips": [
+    {
+      "start": "00:00:05",
+      "end": "00:00:35",
+      "hook": "68% Miss This KVL Sign Trap",
+      "output": "short_01_kvl_sign.mp4",
+      "captions": [
+        { "start": 0.2, "end": 3.5, "text": "68% of students flip the battery sign in KVL", "highlight": "68%" },
+        { "start": 3.6, "end": 7.4, "text": "Plus to minus is always a voltage drop: -E", "highlight": "-E" },
+        { "start": 7.5, "end": 12.0, "text": "Lock this rule before touching the resistor", "highlight": "Lock this rule" }
+      ]
+    }
+  ]
+}

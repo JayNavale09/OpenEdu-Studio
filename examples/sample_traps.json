@@ -1,0 +1,109 @@
+{
+  "title": "Electrostatics & Kirchhoff Circuits — High-Trap Board Drill",
+  "subject": "Physics",
+  "chapter": "Current Electricity & Gauss Law",
+  "description": "Timed diagnostic of high-frequency sign convention, boundary condition, and circuit symmetry traps.",
+  "default_time_sec": 45,
+  "questions": [
+    {
+      "id": "phy_kirchhoff_sign",
+      "prompt": "While traversing a closed loop clockwise in Kirchhoff's Voltage Law, you pass through a 6 V cell from its positive terminal to its negative terminal, and then across a 3 ohm resistor carrying 2 A in the same direction as your traversal. What is the net potential change across these two elements?",
+      "options": [
+        "-12 V",
+        "0 V",
+        "+12 V",
+        "-6 V"
+      ],
+      "correct_index": 0,
+      "trap_option_index": 1,
+      "trap_type": "Sign convention trap",
+      "trap_rate_pct": 68,
+      "marks": 3,
+      "year": "2024",
+      "time_sec": 45,
+      "wrong_rubric": "Candidates wrote +6 V for the battery and -6 V for the resistor, getting 0 V because they forgot that moving from positive to negative terminal is a potential drop (-6 V), not a rise.",
+      "right_rubric": "Moving from + to - across the cell drops potential by -6 V. Moving with the current through the 3 ohm resistor also drops potential by -IR = -(2 A)(3 ohm) = -6 V. Total change = -6 V + (-6 V) = -12 V.",
+      "mark_scheme": [
+        { "code": "M1", "step": "Record potential change across cell (+ to -) as -6 V" },
+        { "code": "M1", "step": "Record potential drop across resistor in current direction as -IR = -6 V" },
+        { "code": "A1", "step": "Sum algebraic changes correctly to -12 V with unit" }
+      ],
+      "examiner_note": "Examiner reports from 2021-2024 cite reversed KVL signs across cells as the single highest-loss error in 3-mark circuit derivations."
+    },
+    {
+      "id": "phy_gauss_shell",
+      "prompt": "A point charge +q is placed off-center inside an uncharged hollow conducting spherical shell of inner radius a and outer radius b. How is the induced charge distributed on the outer surface of radius b?",
+      "options": [
+        "Non-uniformly, concentrated closest to the off-center charge +q",
+        "Uniformly distributed with total charge +q over the outer surface",
+        "Zero net charge on the outer surface because the shell was initially neutral",
+        "Uniformly distributed with total charge -q over the outer surface"
+      ],
+      "correct_index": 1,
+      "trap_option_index": 0,
+      "trap_type": "Electrostatic shielding confusion",
+      "trap_rate_pct": 71,
+      "marks": 3,
+      "year": "2023",
+      "time_sec": 40,
+      "wrong_rubric": "Students assume the off-center +q pulls outer surface charges asymmetrically. That happens on the INNER cavity wall (-q is non-uniform), not on the outer surface.",
+      "right_rubric": "The conductor bulk has E = 0, so it completely shields the outer surface from the cavity geometry. The outer surface is an equipotential sphere, forcing +q to spread uniformly over radius b.",
+      "mark_scheme": [
+        { "code": "B1", "step": "Identify -q induced non-uniformly on inner cavity wall via Gauss law in conductor bulk" },
+        { "code": "M1", "step": "Use charge conservation on neutral shell to obtain +q on outer surface" },
+        { "code": "A1", "step": "State outer surface distribution is uniform due to electrostatic shielding (E = 0 inside bulk)" }
+      ],
+      "examiner_note": "Always distinguish inner cavity distribution (non-uniform) from outer spherical surface distribution (uniform)."
+    },
+    {
+      "id": "phy_capacitor_dielectric",
+      "prompt": "A parallel-plate capacitor is charged to voltage V and then DISCONNECTED from the battery. A dielectric slab of constant K = 3 is slowly inserted to fill the gap. What happens to the stored electrostatic energy U?",
+      "options": [
+        "Increases by a factor of 3 because C increases to 3C",
+        "Remains unchanged because charge Q is conserved",
+        "Decreases to U / 3 because Q is fixed and U = Q^2 / (2C)",
+        "Decreases to U / 9 because electric field drops by a factor of 3"
+      ],
+      "correct_index": 2,
+      "trap_option_index": 0,
+      "trap_type": "Wrong formula branch",
+      "trap_rate_pct": 64,
+      "marks": 2,
+      "year": "2024",
+      "time_sec": 35,
+      "wrong_rubric": "Candidates mechanically applied U = (1/2) C V^2 assuming V stayed constant, ignoring the word DISCONNECTED in the stem.",
+      "right_rubric": "Because the battery is disconnected, charge Q stays constant while C becomes KC. Using U = Q^2 / (2C), new energy is U' = Q^2 / (2KC) = U / 3; the lost energy does mechanical work pulling the slab in.",
+      "mark_scheme": [
+        { "code": "M1", "step": "Identify Q = constant (battery disconnected) and select U = Q^2 / (2C)" },
+        { "code": "A1", "step": "Substitute C' = 3C to conclude U' = U / 3" }
+      ],
+      "examiner_note": "Underline CONNECTED (V constant -> use 1/2 CV^2) vs DISCONNECTED (Q constant -> use Q^2 / 2C) before writing a single equation."
+    },
+    {
+      "id": "phy_wheatstone_ratio",
+      "prompt": "In a meter bridge experiment, a student finds the null point at 40 cm from the left end. Before repeating the trial, they swap the unknown resistor X and standard resistor R, and neglect end-corrections of 1 cm at each end. Which formula avoids the common ratio-inversion error?",
+      "code_snippet": "Left gap: X,  Right gap: R\nNull length from left: l = 40 cm,  End correction: e = 1 cm",
+      "options": [
+        "X / R = (40 + 1) / (60 + 1) = 41 / 61",
+        "X / R = (40 - 1) / (60 - 1) = 39 / 59",
+        "X / R = (60 + 1) / (40 + 1) = 61 / 41",
+        "X / R = 40 / 60 because end corrections cancel out"
+      ],
+      "correct_index": 0,
+      "trap_option_index": 3,
+      "trap_type": "Omitted boundary correction",
+      "trap_rate_pct": 59,
+      "marks": 3,
+      "year": "2022",
+      "time_sec": 50,
+      "wrong_rubric": "Candidates assumed equal end corrections e at both ends cancel out in the ratio l / (100 - l). Adding a constant to numerator and denominator changes the ratio unless l = 50 cm.",
+      "right_rubric": "Effective left length is (l + e) = 41 cm and effective right length is (100 - l + e) = 61 cm. By balanced bridge symmetry, X / R = 41 / 61.",
+      "mark_scheme": [
+        { "code": "M1", "step": "Write effective balanced lengths as l + e and (100 - l) + e" },
+        { "code": "M1", "step": "Match X to left length and R to right length without inverting" },
+        { "code": "A1", "step": "Evaluate X / R = 41 / 61" }
+      ],
+      "examiner_note": "End corrections cancel ONLY at the midpoint l = 50 cm; at any other balance point they shift the ratio."
+    }
+  ]
+}

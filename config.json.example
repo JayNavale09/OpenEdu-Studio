@@ -11,9 +11,27 @@
     "telegram": "https://t.me/YourChannelInvite",
     "whatsapp": "https://whatsapp.com/channel/YourChannel"
   },
+  "pdf": {
+    "engine": "auto",
+    "stamp_links": true,
+    "stamp_mode": "overlay"
+  },
+  "corpus": {
+    "db_path": "./corpus_index/openedu_corpus.db",
+    "diagrams_dir": "./corpus_index/diagrams",
+    "default_token_budget": 3500
+  },
+  "simulator": {
+    "default_time_sec": 45,
+    "inline_diagrams": true
+  },
   "ffmpeg": {
-    "threads": 8,
+    "threads": 4,
     "preset": "ultrafast",
-    "crf": 26
+    "crf": 26,
+    "silence_noise_db": -32,
+    "silence_min_duration": 0.6,
+    "silence_pad_sec": 0.12,
+    "shorts_resolution": "720x1280"
   }
 }

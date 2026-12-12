@@ -1,7 +1,10 @@
 .env
 config.json
+.venv/
+venv/
 .pdf_workspace/
 .shorts_tmp/
+.pytest_cache/
 __pycache__/
 *.pyc
 *.pyo
@@ -12,7 +15,14 @@ __pycache__/
 *.jpeg
 *.png
 *.zip
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.ass
 *.txt
+!requirements.txt
+!requirements-optional.txt
 .batch_queue.txt
 .merge_list.txt
 .tab_ip_cache
