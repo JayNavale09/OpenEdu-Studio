@@ -1,0 +1,4 @@
+# Optional HTML/CSS PDF backend (requires system Pango + Cairo libraries)
+# On Debian/Ubuntu: sudo apt install libpango-1.0-0 libpangoft2-1.0-0 libcairo2
+# On macOS (Homebrew): brew install pango cairo
+weasyprint>=60.0
